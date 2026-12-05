@@ -1,0 +1,47 @@
+{
+  "quality": {
+    "initial_rows": 1000,
+    "cleaned_rows": 1000,
+    "duplicates_removed": 0,
+    "age_imputed": 0,
+    "bill_amount_imputed": 0,
+    "date_order_anomalies": 243,
+    "valid_stay_records": 757
+  },
+  "kpis": {
+    "total_admissions": 1000,
+    "total_billing": 102286512.2,
+    "mean_bill": 102286.51,
+    "median_bill": 105159.49,
+    "mean_age": 45.7,
+    "insured_pct": 49.3,
+    "mean_valid_los_days": 281.0,
+    "top_disease": "Hypertension",
+    "top_department": "Orthopedics",
+    "highest_avg_bill_disease": "Asthma",
+    "highest_avg_bill_value": 107321.41
+  },
+  "disease_counts": {
+    "Hypertension": 139,
+    "Asthma": 132,
+    "Cancer": 132,
+    "Arthritis": 131,
+    "Flu": 121,
+    "Healthy Checkup": 117,
+    "Diabetes": 116,
+    "COVID-19": 112
+  },
+  "gender_counts": {
+    "Female": 354,
+    "Other": 343,
+    "Male": 303
+  },
+  "department_counts": {
+    "Orthopedics": 175,
+    "Oncology": 175,
+    "General Medicine": 171,
+    "Pediatrics": 168,
+    "Neurology": 162,
+    "Cardiology": 149
+  }
+}
