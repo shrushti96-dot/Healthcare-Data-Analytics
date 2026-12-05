@@ -39,6 +39,10 @@ This repository implements an end-to-end Python ETL pipeline (`src/etl_pipeline.
 
 ## System Architecture
 
+<div align="center">
+  <img src="assets/architecture.png" alt="Healthcare Data Analytics Architecture" width="100%" />
+</div>
+
 ```mermaid
 flowchart LR
     Raw["Raw Admissions CSV<br/>(data/healthcare_dataset_1000.csv)"] --> Val["Schema & Type Validation<br/>(src/etl_pipeline.py)"]
@@ -87,6 +91,7 @@ Healthcare-Data-Analytics/
 ├── app.py                              # Interactive Streamlit & Plotly analytics dashboard
 ├── requirements.txt                    # Python dependencies
 ├── .gitignore
+├── .github/workflows/ci.yml            # Automated CI tests & ETL verification
 ├── LICENSE                             # MIT License
 ├── src/
 │   ├── __init__.py
